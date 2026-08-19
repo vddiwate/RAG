@@ -6,3 +6,4 @@ sentence-transformers
 pypdf
 python-dotenv
 ipython
+beautifulsoup4
