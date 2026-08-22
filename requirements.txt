@@ -7,3 +7,4 @@ pypdf
 python-dotenv
 ipython
 beautifulsoup4
+langchain-text-splitters
