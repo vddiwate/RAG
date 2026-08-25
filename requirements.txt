@@ -10,3 +10,5 @@ beautifulsoup4
 langchain-text-splitters
 langchain-groq
 langchain-experimental
+wikipedia
+faiss-cpu
