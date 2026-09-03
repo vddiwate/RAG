@@ -12,3 +12,6 @@ langchain-groq
 langchain-experimental
 wikipedia
 faiss-cpu
+fastapi
+uvicorn
+python-multipart

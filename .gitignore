@@ -6,3 +6,7 @@ __pycache__/
 .ipynb_checkpoints/
 **/my_chroma_db/
 **/my_faiss_index/
+**/faiss_index/
+*.log
+**/logs/
+**/uploads/
